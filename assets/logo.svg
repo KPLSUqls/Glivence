@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"
+     viewBox="0 0 256 256" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Glivence</title>
+  <desc id="logo-description">Two rounded layers with a pair of staggered eyes.</desc>
+
+  <defs>
+    <linearGradient id="green-fill" gradientUnits="userSpaceOnUse"
+                    x1="22" y1="122" x2="232" y2="162">
+      <stop offset="0" stop-color="#1D9F67"/>
+      <stop offset=".55" stop-color="#33CC73"/>
+      <stop offset="1" stop-color="#98E481"/>
+    </linearGradient>
+    <linearGradient id="mint-fill" gradientUnits="userSpaceOnUse"
+                    x1="25" y1="122" x2="208" y2="51">
+      <stop offset="0" stop-color="#A9EBCD"/>
+      <stop offset="1" stop-color="#DAF6E6"/>
+    </linearGradient>
+  </defs>
+
+  <path id="lower-layer" fill="url(#green-fill)" transform="translate(0 52)"
+        d="M 103 33
+           C 119 23 137 23 153 32
+           L 226 74
+           C 247 86 247 108 226 121
+           L 151 166
+           C 134 176 120 180 102 170
+           L 30 127
+           C 10 115 9 95 29 82
+           Z"/>
+
+  <path id="upper-layer" fill="url(#mint-fill)"
+        d="M 103 33
+           C 119 23 137 23 153 32
+           L 226 74
+           C 247 86 247 108 226 121
+           L 151 166
+           C 134 176 120 180 102 170
+           L 30 127
+           C 10 115 9 95 29 82
+           Z"/>
+
+  <g id="eyes" fill="#0F5949">
+    <rect id="left-eye" x="116" y="91" width="16" height="34" rx="8"/>
+    <rect id="right-eye" x="160" y="77" width="16" height="33" rx="8"/>
+  </g>
+</svg>
