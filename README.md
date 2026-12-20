@@ -6,7 +6,7 @@
   </picture>
   <h3>Glide with Ease.</h3>
   <p>A customizable Windows desktop workspace for your apps.</p>
-  <p><b>Windows x64</b> · <b>v1.0.0</b> · English &amp; 한국어</p>
+  <p><b>Windows x64</b> · <b>v1.0.1</b> · English &amp; 한국어</p>
   <p>English | <a href="README.ko.md">한국어</a></p>
   <p><a href="https://github.com/KPLSUqls/Glivence/releases"><b>Download &amp; Release Notes</b></a></p>
 </div>
