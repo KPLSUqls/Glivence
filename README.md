@@ -73,7 +73,7 @@ Portable settings are saved in the local `Data` folder beside the executable. Fo
 - Target applications must be installed or otherwise available on your PC. Glivence does not bundle AI services or subscriptions.
 - Available layouts depend on display space and each app's minimum window size. Compatibility varies by application; taskbar integration is experimental.
 
-The initial release is not digitally signed, so Windows SmartScreen may display a warning. Obtain packages from the official Releases page and compare their SHA-256 hashes with `SHA256SUMS.txt`.
+Glivence is currently not digitally signed, so Windows SmartScreen may display a warning. Obtain packages from the official Releases page and compare their SHA-256 hashes with `SHA256SUMS.txt`.
 
 ## Updates
 
